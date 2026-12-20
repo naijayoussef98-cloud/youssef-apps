@@ -31,9 +31,9 @@ a:focus-visible, button:focus-visible, .button:focus-visible {
 .skip:focus { inset-inline-start: 12px; }
 header.site { border-bottom: 1px solid var(--line); background: var(--sand); }
 header.site .wrap { padding-bottom: 16px; }
-nav.pages { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 12px 0 0; list-style: none; }
-nav.pages a { display: inline-block; padding: 10px 14px; min-height: 44px; text-decoration: none; color: var(--ink-2); border-radius: 8px; }
-nav.pages a[aria-current="page"] { color: var(--ink); background: #fff; border: 1px solid var(--line); font-weight: 700; }
+ul.pages { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 12px 0 0; list-style: none; }
+ul.pages a { display: inline-block; padding: 10px 14px; min-height: 44px; text-decoration: none; color: var(--ink-2); border-radius: 8px; }
+ul.pages a[aria-current="page"] { color: var(--ink); background: #fff; border: 1px solid var(--line); font-weight: 700; }
 h1 { font-size: 2rem; line-height: 1.35; margin: 24px 0 8px; }
 h2 { font-size: 1.35rem; line-height: 1.4; margin: 40px 0 8px; }
 h3 { font-size: 1.1rem; margin: 24px 0 6px; }
